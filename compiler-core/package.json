@@ -1,0 +1,22 @@
+{
+  "name": "ae-compiler-engine",
+  "version": "1.0.0",
+  "description": "After Effects Expression & Project Structure Compiler",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "compile": "bun build src/index.ts --compile --outfile dist/ae-compiler-engine"
+  },
+  "dependencies": {
+    "acorn": "^8.11.3",
+    "astring": "^1.9.0",
+    "commander": "^11.1.0",
+    "estree-walker": "^3.0.3",
+    "fast-xml-parser": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/acorn": "^4.0.6",
+    "@types/node": "^20.11.20",
+    "typescript": "^5.3.3"
+  }
+}

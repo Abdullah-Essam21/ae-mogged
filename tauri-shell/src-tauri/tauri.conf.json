@@ -1,0 +1,38 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/schema.json",
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devPath": "http://localhost:1420",
+    "distDir": "../dist"
+  },
+  "package": {
+    "productName": "ae-optimizer",
+    "version": "1.0.0"
+  },
+  "bundle": {
+    "active": true,
+    "category": "DeveloperTool",
+    "externalBin": [
+      "binaries/ae-compiler-engine"
+    ],
+    "identifier": "com.ae-optimizer.dev",
+    "targets": "all"
+  },
+  "permissions": [
+    "shell:allow-execute", 
+    "fs:allow-read-write",
+    "dialog:default"
+  ],
+  "app": {
+    "windows": [
+      {
+        "fullscreen": false,
+        "height": 800,
+        "resizable": true,
+        "title": "After Effects Optimizer",
+        "width": 1200
+      }
+    ]
+  }
+}
